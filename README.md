@@ -66,10 +66,14 @@
 |---|---|
 | ![Home, dark](screenshots/home-dark-1920.png) | ![Home, light](screenshots/home-light-1280.png) |
 | Home dashboard, dark | Home dashboard, light |
-| ![Quotation](screenshots/quotation.png) | ![Tax Invoice](screenshots/tax-invoice.png) |
-| Quotation, ready to print | Tax Invoice, ready to print |
-| ![Library](screenshots/library.png) | ![Editor](screenshots/editor.png) |
-| Saved documents library | Document editor |
+| ![Editor](screenshots/editor.png) | ![Editor, dark](screenshots/editor-dark.png) |
+| Document editor, light | Document editor, dark |
+| ![Library](screenshots/library.png) | ![Library, dark](screenshots/library-dark.png) |
+| Saved documents library, light | Saved documents library, dark |
+| ![Quotation](screenshots/quotation.png) | ![Pro Forma Invoice](screenshots/proforma-invoice.png) |
+| Quotation, ready to print | Pro Forma Invoice, ready to print |
+| ![Tax Invoice](screenshots/tax-invoice.png) | ![Delivery Note](screenshots/delivery-note.png) |
+| Tax Invoice, ready to print | Delivery Note, ready to print |
 
 ### Editor in action
 
